@@ -15,4 +15,6 @@ Or, if you've downloaded the source, `cd` into the directory and run:
 $ npm install .
 ```
 
+If you're still having some issues, you might want to install [gitBASH for Windows](https://git-for-windows.github.io/)
+
 Cheers! Please file an issue if there are errors in this wiki. Thanks!
