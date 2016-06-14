@@ -2,6 +2,8 @@ The TestRPC depends on resources that aren't installed on Windows by default. Be
 
 1. Install [Python 2.7](https://www.python.org/download/releases/2.7/) if not already installed, and make sure to [add its install location to your PATH](http://www.anthonydebarros.com/2014/02/16/setting-up-python-in-windows-8-1/).
 1. Install OpenSSL from [here](http://slproweb.com/products/Win32OpenSSL.html). Make sure to choose the right package for your architecture, and only install the full package (not the light version). You **must** install OpenSSL at its recommended location - do not change the install path.
+1. Create a "tmp" directory at the root of your default drive.
+1. Add the directory containing "solc.exe" to your path. The binary is available in [the latest webthree-umbrella release](https://github.com/ethereum/webthree-umbrella/releases).
 
 Afterward, if you're installing the TestRPC globally, run the following in a command prompt:
 
