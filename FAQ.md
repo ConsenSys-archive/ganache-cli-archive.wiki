@@ -4,4 +4,4 @@ You need to fix your permissions - see this [video and instructions](https://doc
 
 ## I'm on Windows and I see an error in the `npm` output about `Failed at the secp256k1@3.1.0 rebuild` 
 
-This is probably because OpenSSL is not installed correctly. Please follow the Windows installation instructions in the Wiki: https://github.com/ethereumjs/testrpc/wiki/Installing-TestRPC-on-Windows
+This is probably because OpenSSL is not installed correctly. Please follow the Windows installation instructions in the Wiki: https://github.com/trufflesuite/ganache-cli/wiki/Installing-TestRPC-on-Windows
