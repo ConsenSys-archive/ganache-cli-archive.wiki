@@ -1,1 +1,1 @@
-Welcome to the testrpc wiki!
+Welcome to the ganache-cli wiki!
